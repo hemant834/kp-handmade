@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // This allows open read and write access for testing purposes.
+    // Replace with proper security rules before going into production!
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

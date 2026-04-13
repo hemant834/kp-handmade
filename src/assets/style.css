@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+/* Global Styles */
+* {
+  @apply transition-colors duration-300;
+}
+
+body {
+  @apply bg-theme-bg text-dark-text font-sans;
+}
+
+/* Smooth scrolling */
+html {
+  @apply scroll-smooth;
+}
+
+/* Custom component utilities */
+.btn-primary {
+  @apply px-6 py-3 bg-theme-accent text-white rounded-lg font-medium
+         hover:bg-theme-hover transition-colors duration-300 shadow-soft
+         hover:shadow-soft-md;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-white border-2 border-theme-accent text-theme-accent
+         rounded-lg font-medium hover:bg-theme-light transition-colors
+         duration-300;
+}
+
+.btn-ghost {
+  @apply px-6 py-3 text-theme-accent font-medium hover:text-theme-hover
+         transition-colors duration-300;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-soft hover:shadow-soft-lg
+         transition-shadow duration-300;
+}
+
+.card-hover {
+  @apply transform hover:scale-105 transition-transform duration-300;
+}
+
+/* Loading animation */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
+/* ScrollBar customization */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-theme-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-theme-accent rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-theme-hover;
+}

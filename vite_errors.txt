@@ -1,0 +1,65 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 66 modules transformed.
+node.exe : [31mΓ£ù[39m 
+Build failed in 1.72s
+At line:1 char:1
++ & 
+"C:\nvm4w\nodejs/node.exe" "C
+:\nvm4w\nodejs/node_modules/n
+pm/bin/np ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([31mΓ£  
+  ù[39m Build failed in 1   
+ .72s:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[31merror during build:
+[31m[vite:json] [plugin 
+vite:json] 
+src/data/products.json: 
+Failed to parse JSON 
+file.[31m
+file: [36mC:/Users/heman/One
+Drive/Desktop/kp handmade/src
+/data/products.json[31m
+    at getRollupError (file:/
+//C:/Users/heman/OneDrive/Des
+ktop/kp%20handmade/node_modul
+es/rollup/dist/es/shared/pars
+eAst.js:402:41)
+    at error (file:///C:/User
+s/heman/OneDrive/Desktop/kp%2
+0handmade/node_modules/rollup
+/dist/es/shared/parseAst.js:3
+98:42)
+    at Object.error (file:///
+C:/Users/heman/OneDrive/Deskt
+op/kp%20handmade/node_modules
+/rollup/dist/es/shared/node-e
+ntry.js:22249:20)
+    at Object.error (file:///
+C:/Users/heman/OneDrive/Deskt
+op/kp%20handmade/node_modules
+/rollup/dist/es/shared/node-e
+ntry.js:21298:42)
+    at Object.handler (file:/
+//C:/Users/heman/OneDrive/Des
+ktop/kp%20handmade/node_modul
+es/vite/dist/node/chunks/conf
+ig.js:8890:11)
+    at Object.handler (file:/
+//C:/Users/heman/OneDrive/Des
+ktop/kp%20handmade/node_modul
+es/vite/dist/node/chunks/conf
+ig.js:33730:13)
+    at file:///C:/Users/heman
+/OneDrive/Desktop/kp%20handma
+de/node_modules/rollup/dist/e
+s/shared/node-entry.js:22571:
+40[39m
