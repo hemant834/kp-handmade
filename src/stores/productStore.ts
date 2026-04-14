@@ -3,7 +3,7 @@ import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
 import type { Product } from '@/types'
 
-const API_URL = 'http://localhost:3000';
+const API_URL = 'https://kp-handmade.onrender.com';
 
 export const useProductStore = defineStore('product', () => {
   const products = ref<Product[]>([])
