@@ -49,7 +49,7 @@ export interface Order {
   subtotal: number;
   tax: number;
   shipping: number;
-  status: 'pending' | 'completed' | 'cancelled';
+  status: 'pending' | 'pending_whatsapp' | 'completed' | 'cancelled';
   createdAt: Date;
   paymentId?: string;
 }
